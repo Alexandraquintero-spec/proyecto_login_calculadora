@@ -22,6 +22,52 @@ El sistema permite:
 * Almacenamiento del historial de operaciones en MySQL.
 * Consulta del historial de operaciones realizadas por el usuario.
 
+Uso de Inteligencia Artificial (chatGPT)
+
+Durante el desarrollo del proyecto se utilizó inteligencia artificial como herramienta de apoyo para la resolución de dudas técnicas, mejora visual de la interfaz y acompañamiento en el proceso de despliegue del sistema.
+
+Principales consultas realizadas
+1. Diseño visual de la calculadora
+
+Se solicitó apoyo para mejorar la apariencia de la calculadora científica mediante la personalización de estilos CSS.
+
+Prompt utilizado:
+
+"Guiame paso a paso para modificar los colores de la calculadora. Utilizar una combinación profesional basada en tonos naranja, gris y rojo.
+Resultado obtenido:
+
+Modernización de la interfaz.
+Mejor contraste visual.
+Apariencia más profesional y atractiva.
+
+2. Solución de errores de conexión con MySQL
+
+Se utilizó la IA para identificar y corregir errores relacionados con la conexión entre Node.js y MySQL.
+
+Prompt utilizado:
+
+"Ayúdame a identificar por qué aparece el error 'Access denied for user root@localhost' al intentar conectar mi aplicación Node.js con MySQL."
+
+Resultado obtenido:
+
+Revisión del archivo de variables de entorno.
+Verificación de credenciales de acceso.
+Corrección de la configuración de la base de datos.
+Validación exitosa de la conexión.
+
+3. Publicación del proyecto en GitHub
+
+Se utilizó la IA para recibir orientación sobre el proceso de publicación del proyecto en GitHub.
+
+Prompt utilizado:
+
+"Explícame paso a paso cómo crear un repositorio, subir mi proyecto".
+
+Resultado obtenido:
+
+Creación del repositorio en GitHub.
+Organización de archivos para publicación.
+Eliminación de dependencias innecesarias (node_modules).
 
 # 1. Requisitos Previos
 
