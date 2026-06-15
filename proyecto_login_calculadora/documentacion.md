@@ -61,7 +61,7 @@ Se utilizó la IA para recibir orientación sobre el proceso de publicación del
 
 Prompt utilizado:
 
-"Explícame paso a paso cómo crear un repositorio, subir mi proyecto".
+"Explícame paso a paso cómo crear un repositorio en git hup para subir mi proyecto".
 
 Resultado obtenido:
 
